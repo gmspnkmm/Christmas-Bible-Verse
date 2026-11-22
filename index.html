@@ -1,18 +1,17 @@
 <html>
   <title>Bible 1</title>
   <style>
-    .foto-portrait-utuh {
-  width: auto;
-  max-width: 100%;
-  max-height: 85vh; /* Maksimal tinggi 85% dari tinggi layar HP agar tidak kepanjangan */
-  height: auto;
+.foto-fullscreen-hp {
+  width: 100%;
+  height: 100dvh; /* Memenuhi 100% tinggi layar HP (mendukung layar HP modern) */
+  object-fit: cover; /* Menyesuaikan rasio HP yang berbeda-beda tanpa gepeng */
+  object-position: center; /* Fokus tetap di tengah foto */
   display: block;
-  margin: 0 auto; /* Membuat posisi foto berada di tengah layar */
 }
   </style>
   <body>
     <div>
-      <img src="1.jpg" alt="Poster Produk" class="foto-portrait-utuh">
+      <img src="1.jpg" alt="Poster Produk" class="foto-fullscreen-hp">
     </div>
   </body>
 </html>
